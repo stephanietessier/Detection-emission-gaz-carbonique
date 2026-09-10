@@ -1,4 +1,4 @@
-# Estimation des émissions de CO₂ — Projet Machine Learning AI for Good
+# Estimation des émissions de CO₂ - Projet Machine Learning AI for Good
 
 Ce projet montre comment créer un modèle de machine learning capable d'estimer les émissions de CO₂ à partir de données imaginées sur des bâtiments, véhicules ou petites organisations.
 
